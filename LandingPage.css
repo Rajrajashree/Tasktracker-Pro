@@ -1,0 +1,217 @@
+/* Light theme background */
+.landing-background {
+    min-height: 100vh;
+    background: lightblue; /* Light neutral background */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: "Poppins", sans-serif;
+    padding: 2rem;
+}
+
+
+/* Card layout */
+.landing-card {
+    padding: 2rem 1rem;
+    text-align: center;
+    max-width: 900px;
+    width: 100%;
+}
+
+
+    /* Icon */
+.icon {
+    font-size: 3.5rem;
+    margin-bottom: 1rem;
+    }
+    
+    /* Title */
+.landing-card h1 {
+    font-size: 2rem;
+     margin-bottom: 0.3rem;
+     color: #333;
+    }
+    
+/* Brand span */
+.brand {
+    color: #f57c00;
+    font-weight: bold;
+}
+
+/* Subtitle */
+    .subtitle {
+    color: #444;
+    font-size: 1.1rem;
+    margin-bottom: 2rem;
+}
+    
+    /* Features grid */
+     .features-grid {
+ display: grid;
+grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+ gap: 1rem;
+margin-bottom: 2rem;
+ }
+
+.feature-tile {
+ background-color: #fff5e1;
+ padding: 1rem;
+ border-radius: 1rem;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+transition: transform 0.3s ease;
+    }
+.feature-tile:hover {
+    transform: translateY(-5px);
+    }
+    
+    /* Action buttons */
+ .action-buttons button {
+    padding: 0.8rem 1.5rem;
+    margin: 0.4rem;
+    border: none;
+    border-radius: 25px;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: background 0.3s ease;
+ }
+
+.action-buttons button:first-of-type {
+    background-color: #f57c00;
+color: white;
+    }
+    
+.action-buttons button:first-of-type:hover {
+    background-color: #e65100;
+}
+
+    .action-buttons button:last-of-type {
+    background-color: #ffffff;
+     border: 2px solid #f57c00;
+    color: #f57c00;
+ }
+    
+.action-buttons button:last-of-type:hover {
+    background-color: #fff3e0;
+ }
+    
+    /* Footer */
+footer {
+    margin-top: 2rem;
+    font-size: 0.9rem;
+    color: #777;
+ }
+    
+/* Animation */
+@keyframes slideUp {
+      from {
+    opacity: 0;
+transform: translateY(60px);
+  }
+    to {
+    opacity: 1;
+    transform: translateY(0);
+    }
+ }
+    
+    /* --- NEW MODAL STYLES --- */
+    
+    .modal-overlay {
+        position: fixed;
+        top: 0;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        background-color: rgba(0, 0, 0, 0.6);
+        backdrop-filter: blur(5px);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        z-index: 1000;
+        animation: fadeIn 0.3s ease-out;
+    }
+    
+    .modal-content {
+        background: #ffffff;
+        padding: 2rem;
+        border-radius: 1rem;
+        box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+        width: 100%;
+        max-width: 400px;
+        position: relative;
+        animation: slideUpModal 0.4s ease-out;
+    }
+    
+    .modal-close-button {
+        position: absolute;
+        top: 10px;
+        right: 15px;
+        background: none;
+        border: none;
+        font-size: 1.5rem;
+        color: #aaa;
+        cursor: pointer;
+    }
+    
+    .modal-form h2 {
+        text-align: center;
+        font-size: 1.5rem;
+        margin-bottom: 1.5rem;
+        color: #333;
+    }
+    
+    .modal-form input {
+        width: 100%;
+        padding: 0.8rem;
+        margin-bottom: 1rem;
+        border: 1px solid #ddd;
+        border-radius: 8px;
+        font-size: 1rem;
+        box-sizing: border-box;
+    }
+    
+    .modal-button {
+        width: 100%;
+        padding: 0.8rem;
+        border: none;
+        border-radius: 8px;
+        background-color: #f57c00;
+        color: white;
+        font-size: 1rem;
+        font-weight: bold;
+        cursor: pointer;
+        transition: background-color 0.2s;
+    }
+    
+    .modal-button:hover {
+        background-color: #e65100;
+    }
+    
+    .modal-switch-text {
+        text-align: center;
+        margin-top: 1rem;
+        color: #666;
+    }
+    
+    .modal-switch-text span {
+        color: #f57c00;
+        font-weight: bold;
+        cursor: pointer;
+    }
+    
+    .modal-message {
+        text-align: center;
+        font-weight: bold;
+        margin-top: 1rem;
+        color: #2e7d32;
+    }
+    
+    @keyframes fadeIn {
+        from { opacity: 0; }
+        to { opacity: 1; }
+    }
+    
+    @keyframes slideUpModal {
+        from { transform: translateY(30px); opacity: 0; }
+        to { transform: translateY(0); opacity: 1; }
+    }
+    
